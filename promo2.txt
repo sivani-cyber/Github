@@ -1,1 +1,2 @@
 promo2 file
+friend 2
